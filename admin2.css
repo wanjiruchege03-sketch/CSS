@@ -1,0 +1,62 @@
+header {
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  background-color: red;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+main {
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+img {
+  width: 30px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.category {
+  position: relative;
+  background-color: lightgreen;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid lightgray;
+  flex: 1;
+  margin: 5px;
+}
+h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+#delegates {
+  background-color: aquamarine;
+}
+#delegates p {
+  color: rgb(14, 234, 164);
+  font-weight: bold;
+}
+.category p:nth-child(3) {
+  font-size: 30px;
+}
+#checked-in {
+  background-color: blueviolet;
+}
+#active {
+  background-color: orange;
+}
+#questions {
+  background-color: green;
+}
+ 

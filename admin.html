@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     h1 { font-size: 30px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            border: none;}
+    h3 {color: black;
+            font-size: 20px;}
+    .heading-row{display: flex;
+        justify-content:space-between;
+        align-items: center;
+        padding-right: 10px;}
+    .top-bar{display: flex;
+            justify-content: space-between;
+            align-items: center;
+             padding:0px;
+             width: 100%;}
+        
+     img{width: 20px;}
+    .big-box{ display: flex;
+            justify-content: center;
+            border: none;
+            border-width: 2px;}
+
+    .button-container{display: flex;
+                        justify-content:flex-end;
+                        padding: 10px;}
+
+    .import-users-button{ display: flex;
+                        justify-content:flex-end;
+                        padding: 10px;
+                            font-weight: bold;
+                            padding: 10px 20px;
+                            background-color: red;
+                            color: white;
+                            border: none;
+                            border-radius: 5px;
+                            cursor: pointer }
+    .number {font-size: 28px;
+            font-weight: bold;
+            padding: 2px;;
+             margin:3px;
+            line-height: 14px;}
+.box-delegates{ background-color: rgb(239, 197, 204);
+            color: rgb(48, 14, 20);
+            margin: 10px;
+            width: 280px;
+            text-align: left;
+            border-width: 2px;
+            border-style: solid;
+            font-size: 18px;
+            border-radius: 10px;}
+.box-checked{background-color: rgb(244, 175, 183);
+            color: rgb(133, 47, 60);
+            margin: 10px;
+            width: 280px;
+            text-align: left;
+            border-width: 2px;
+            border-style: solid;
+            font-size: 18px;
+            border-radius: 10px;}
+.box-active{background-color: rgb(145, 235, 11);
+            color: rgb(22, 107, 22);
+            margin: 10px;
+            width: 280px;
+            text-align: left;
+            border-width: 2px;
+            border-style: solid;
+            font-size: 18px;
+            border-radius: 10px;}
+.box-questions{background-color: rgb(232, 232, 165);
+            color: rgb(223, 146, 46);
+            margin: 10px;
+            width: 280px;
+            text-align: left;
+            border-width: 2px;
+            border-style: solid;
+            font-size: 18px;
+            border-radius: 10px;}
+    </style>
+</head>
+<body>
+<header>
+    <div>
+    <h1>Admin Dashboard</h1>
+    <div>
+   <p></p>>Kenya Software Summit 2025: Management Overview.
+    </div>
+    <div class="button-container">
+    <button class="import-users-button">Import Users</button></div>
+</header>
+
+    <main>
+    <div class="big-box">
+        <div class="box-delegates">
+            <div class="heading-row">
+            <h3>Total Delegates </h3>
+            <img src="people icon.webp" alt="people icon"></div>
+             <div class="number"> 2024 </div> 
+             <div class="label">2017 attendees, 0 organizers.</div>
+        </div>
+
+        <div class="box-checked">
+             <div class="heading-row">
+            <h3>Checked In</h3>
+            <img src="QR Icon.png" alt="qr code icon"></div>
+            <div class="number">763</div>  
+            <div class="label"> 38% attendance rate.</div>
+        </div>
+
+        <div class="box-active">
+             <div class="heading-row">
+            <h3>Active Sessions[Day 1]</h3>
+            <img src="cal icon.jpg" alt="calendar icon"></div>
+            <div class="number"> 1 </div>  
+            <div class="label"> Keynote: Position Kenya as a software innovation hub.</div>
+
+        </div>
+        <div class="box-questions">
+            <div class="heading-row">
+            <h3>Live Questions</h3>
+            <img src="message icon.png" alt="messages icon"></div>
+            <div class="number"> 0 </div>
+        <div class="label"> No live Q&A submitted yet.</div>
+        </div>
+
+    </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Selectors and Specificity in CSS</title>
+</head>
+<body>
+<h1> CSS Selectors</h1>
+<ul>
+    <li>
+        <strong> Element Selector:</strong> Selects all elements of a given type e.g all, p, div, hi elements
+    </li>
+    <li>
+        <strong> Class Selector:</strong> Selects all elements with  a specific class attribute, Denoted by a period(.) followed by the class name e.g .classname.
+    </li>
+    <li>
+        <strong> ID Selector:</strong> Selects a single element with a specific ID attribute. Denoted by (#) followed by the ID name e.g #idname
+    </li>
+    <li>
+        <strong> Attribute Selector:</strong> Selects elements based on the presence or value of an attribute e.g [type="text"]
+    </li>
+    <li>
+        <strong> Pseudo Class Selector:</strong> Selects elements based on their state or position e.g hover, :first-child
+    </li>
+</ul>
+<h2> Specificity Hierarchy</h2>
+<p>Specificity determines which CSSS rule is applied when multiple rules could apply to the same element. The Hierarchy from lowest to highest specificity is as follows:</p>
+<ol>
+    <li> Element Selector [e.g. p, div]</li>
+    <li> Class Selector [e.g. .classname]</li>
+    <li>ID Selector [e.g. #idname]</li>
+    <li> Inline Style [e.g. style="color: red;]</li>
+</ol>
+<p style="color: brown;"> When multiple selectors apply to the same element, the one with the highest specificity takes precedence. If two selectors have the same specificity, the one that appears last in the CSS will be applied. Internal css is more specific compared to external css.</p>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+ul {
+  background-color: yellow;
+}
+@media screen and (max-width: 480px) {
+  ul {
+    background-color: lightgray;
+  }
+  h1 {
+    color: purple;
+  }
+  body {
+    font-size: 14px;
+  }
+}
+h1 {
+  color: orange;
+}
